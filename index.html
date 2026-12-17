@@ -32,22 +32,22 @@ localStorage.removeItem("usuarioActivo");
 let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
 
 // Usuario 1: Juan
-if (!usuarios.find(u => u.usuario === "ines")) {
+if (!usuarios.find(u => u.usuario === "Carlos")) {
     usuarios.push({
-        usuario: "ines",
-        password: "19853001",
-        saldo: 90000,
+        usuario: "Carlos",
+        password: "85919924",
+        saldo: 120000,
         numeroCuenta: "1031810319",
         tipoCuenta: "ahorro",
         direccion: "N/A",
-        correo: " inespincay011985@gmail.com",
-        residencia: "cantón Isidro ayora provincia del Guayas",
-        estadoCivil: "Union libre",
-        personas: "0",
-        trabajo: "Comerciante",
-        salario: 3800000,
+        correo: "riveracarlosrafael@gmail.com",
+        residencia: "chinandega",
+        estadoCivil: "casado",
+        personas: "2",
+        trabajo: "agricultor",
+        salario: 150,
         gastos: 2000000,
-        deudas: 15000000,
+        deudas: 0,
         inversiones: 0
     });
 }
